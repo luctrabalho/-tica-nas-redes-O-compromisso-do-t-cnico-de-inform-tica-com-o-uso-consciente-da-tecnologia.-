@@ -1,0 +1,118 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+img {
+    max-width: 50%;
+}
+
+
+.titulo{
+    margin-top: 15px;
+    text-align: center;
+    background:blue;
+    font-weight:bold ;
+    padding: 20px;
+
+}
+
+.titulo h1{
+    font: size 32px;;
+    color: aquamarine;
+
+}
+
+.navegar{
+    margin-top: 40px;
+}
+
+.nav{
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+    justify-content: center;
+    list-style: none;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+
+
+/*Menu */
+.nav li a{
+    text-decoration: none;
+    font-size: 18px;
+    text-transform: uppercase;
+    color: purple;
+    background: lightblue;
+    padding: 10px;
+    border-radius: 6px;
+    padding-right: 10px;    
+}
+
+/*Menu com o hover*/
+.nav li a:hover{
+    color: aqua;
+    background:yellow ;
+}
+
+
+.principal{
+    display: grid;
+    grid-template-columns: 400px;
+    gap: 20px;
+    justify-content: center;
+}
+
+
+.etica-1 h2{
+    text-align: center;
+}
+
+
+.etica-h2{
+padding: 10px;
+color: darkgoldenrod;
+font-size: 27px;
+background: lightblue;
+}
+
+.etica-1 p {
+text-align: justify;
+margin-top: 20px;
+font-size: 15px;
+
+}
+
+.etica-2-2{
+    grid-column: 1;
+    justify-content: center;   
+}
+
+.etica-2 h2{
+    text-align: center;
+}
+
+.etica-2 img{
+    margin-top: 20px;
+    margin-left: 100px;
+    background: lightblue;
+    padding: 20px;
+}
+
+
+.rodape{
+    background: lightblue;
+    text-align: center;
+    padding: 15px;
+}
+
+.rodape p{
+    font-size: 22px;
+    color: purple;
+   }
+

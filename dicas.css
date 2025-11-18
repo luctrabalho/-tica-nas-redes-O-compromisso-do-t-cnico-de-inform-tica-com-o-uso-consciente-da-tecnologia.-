@@ -1,0 +1,131 @@
+*{
+    margin:0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+img {
+    max-width: 50%;
+}
+
+
+.titulo{
+    margin-top: 15px;
+    text-align: center;
+    background:#2f00ff;
+    font-weight:bold ;
+    padding: 20px;
+    color: lightblue;
+
+}
+
+
+/*Lista de menu */
+
+.navegar{
+    margin-top: 40px;
+}
+
+.nav{
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+    justify-content: center;
+    list-style: none;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+
+
+/*Menu */
+.nav li a{
+    text-decoration: none;
+    font-size: 18px;
+    text-transform: uppercase;
+    color: purple;
+    background: lightblue;
+    padding: 10px;
+    border-radius: 6px;
+    padding-right: 10px;    
+}
+
+/*Menu com o hover*/
+.nav li a:hover{
+    color: aqua;
+    background:yellow ;
+}
+
+/* fim da lista de menu*/
+
+
+/*CSS da parte principal do site*/
+
+.conteudo{
+    display: grid;
+    grid-template-columns: 400px;
+    gap: 10px;
+    justify-content: center;
+}
+
+/*Primeira section*/
+.dica-1{
+    padding: 20px;
+
+}
+.dica-1 h2{
+    text-align: center;
+    font-size: 26px;
+    color: rgb(0, 0, 0);
+    padding: 10px;
+}
+
+.dica-1 p{
+    padding: 10px;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    background: lightblue;
+}
+
+
+/*Section dica 2*/
+
+.dica-2{
+padding: 10px;
+}
+
+.dica-2 h2{
+    text-align: center;
+    font-size: 26px;
+    color: chocolate;
+    padding: 10px;
+}
+
+.dica-2 p{
+    padding: 10px;
+    color: rgb(3, 3, 3);
+    font-size: 20px;
+    background: lightblue;
+}
+
+.dica-2 h3{
+    text-align: center;
+    color: firebrick;
+    font-size: 24px;
+}
+
+
+/*rodapé*/
+
+.rodape{
+    background: lightblue;
+    text-align: center;
+    padding: 15px;
+}
+
+.rodape p{
+    font-size: 22px;
+    color: purple;
+}
